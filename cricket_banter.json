@@ -1,0 +1,101 @@
+{
+    "voices": {
+        "Alex": "voices/alex_ref.wav",
+        "Bob": "voices/bob_ref.wav"
+    },
+    "conversations": [
+        {
+            "type": "Duo",
+            "participants": [
+                "Alex",
+                "Bob"
+            ],
+            "dialogue": [
+                {
+                    "speaker": "Alex",
+                    "text": "[groan] Another loss, Bob. And a home whitewash, no less. I genuinely don't know what to make of this Indian Test team anymore. [groan] Our fortress has completely crumbled.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.25
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "It's alarming, Alex. [sigh] Forget the losses, it's the manner of the defeats that's shocking. Getting swept by New Zealand and now South Africa at home, where we were once invincible. It's the new coaching regime's most obvious failure.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.25
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "Exactly. [chuckle] The common denominator is Gautam Gambhir's tenure. It's been 16 turbulent months since he took over from Dravid. He was hailed as the man to instill that 'ruthless winning mindset,' but in Tests, it feels like he's injected chaos instead.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "[sigh] The core issue seems to be a complete lack of stability, especially in the batting order. Look at the number three spot! Seven different batters in 18 Tests. That position is the anchor of a Test side—the Dravid-Pujara legacy. Gambhir's obsession with 'experimentation' is destroying confidence.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "The No. 3 Carousel is a perfect metaphor for the muddled thinking. Shubman Gill moves, then Sai Sudharsan plays well, gets dropped, Washington Sundar is suddenly up there, then he's down to No. 8. [laugh] How is any young batter supposed to find rhythm or ownership over their role with that kind of musical chairs?",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "It ties into his reported preference for 'tough characters with limited skills' over 'flamboyant and talented cricketers.' [sigh] He seems to be looking for his own reflection—the gritty fighter—but applying it with the kind of ruthless, almost impatient chopping and changing that doesn't work in the long format. Test cricket demands time, patience, and a long rope for players, particularly in a transition.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "And that's where his success in white-ball cricket—the Champions Trophy, the Asia Cup—blurs the line. That format does reward constant, aggressive tinkering and a fast-paced environment. [sigh] But in Tests, the obsession with all-rounders is killing specialist batting. We're picking players who are primarily white-ball assets, or bowlers whose batting is a bonus, over a pure, established red-ball specialist.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "The constant rotation of players like Nitish Kumar Reddy and the under-bowling of the all-rounders is baffling. [groan] It dilutes the team's primary skill sets. We are losing on pitches we designed to win on, often succumbing to the visiting spinners like Simon Harmer, which is historically unheard of for India at home. It suggests a fundamental misreading of the conditions or a lack of trust in our own specialist spinners.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "The 'home fortress' strategy under Kohli and Dravid was clear: prepare turning tracks, let Ashwin and Jadeja dominate, and the batters grind out the scores. [chuckle] Gambhir seems to be overthinking it, requesting scrambled-omelet pitches and then being surprised when our own batters, who lack that old-school temperament now that Kohli and Rohit have retired from Tests, can't cope.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "[sigh] It really is a double whammy: the retirement of our most experienced batting stalwarts—Kohli, Rohit, and Ashwin—created a natural void. But Gambhir's strategy of constant positional flux has turned a transition into a crisis. The coach is blaming the transition, but his choices seem to be accelerating the instability.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "I fear the long-term damage. [sigh] Suresh Raina, Gambhir’s former teammate, is defending him, saying it’s on the players to have 'belief,' but a coach’s job is to create an environment where that belief can flourish. When you are losing by the biggest margin in your Test history, and no one has an established role, how do you expect a young team to have self-belief?",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "[sigh] He's currently standing defiant, saying it's up to the BCCI to decide his future, and highlighting his white-ball success. But the call for a specialist red-ball coach is growing louder, and I think it's a valid one. The demands of Test cricket are unique, requiring a different temperament and approach, both from players and the support staff. Gambhir’s winning mindset in limited-overs seems to translate to an impatient, chaotic approach in the longest format.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Alex",
+                    "text": "Agreed. [sigh] For the sake of Indian Test cricket, a change in approach, and perhaps a change in the man driving that approach, is desperately needed to restore the balance and that lost 'pride' in the red-ball format.",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                },
+                {
+                    "speaker": "Bob",
+                    "text": "So, putting aside the coaching situation for a moment... [chuckle] which two young batters do you think he needs to absolutely stick with and give a long run to, regardless of a few failures, to start rebuilding?",
+                    "exaggeration": 0.25,
+                    "cfg_weight": 0.5
+                }
+            ]
+        }
+    ]
+}

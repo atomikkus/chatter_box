@@ -1,0 +1,68 @@
+{
+  "voices": {
+    "Alice": "path/to/alice_voice.wav",
+    "Bob": "my_voice.wav",
+    "Charlie": "path/to/charlie_voice.wav"
+  },
+  "conversations": [
+    {
+      "type": "Single",
+      "participants": [
+        "Alice"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alice",
+          "text": "[sigh] Hello, this is a single speaker example.",
+          "exaggeration": 0.5,
+          "cfg_weight": 0.7
+        }
+      ]
+    },
+    {
+      "type": "Duo",
+      "participants": [
+        "Alice",
+        "Bob"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alice",
+          "text": "[sigh] Hi Bob, how are you?"
+        },
+        {
+          "speaker": "Bob",
+          "text": "I'm doing well, Alice. Thanks for asking!"
+        }
+      ]
+    },
+    {
+      "type": "Multi",
+      "participants": [
+        "Alice",
+        "Bob",
+        "Charlie"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alice",
+          "text": "Welcome everyone to the meeting.",
+          "exaggeration": 0.25,
+          "cfg_weight": 0.5
+        },
+        {
+          "speaker": "Bob",
+          "text": "Glad to be here.",
+          "exaggeration": 0.25,
+          "cfg_weight": 0.5
+        },
+        {
+          "speaker": "Charlie",
+          "text": "Excited to get started!",
+          "exaggeration": 0.25,
+          "cfg_weight": 0.5
+        }
+      ]
+    }
+  ]
+}
